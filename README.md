@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**morgan1el37945/morgan1el37945** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **morgan1el37945**, a api designer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Goal: ship something useful every week
+- 🔭 Currently working on personal side projects
+- 👯 Looking to collaborate on open source
+- 🧠 Lifelong learner
+- 💬 Ask me anything about code
+
+## Tech
+
+`PostgreSQL` `Kubernetes` `Bun` `C++` `Vim` `RabbitMQ`
+
+---
+
+_Sometimes i write tests._
